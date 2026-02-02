@@ -1,0 +1,28 @@
+========================================================================
+PHÂN TÍCH CELL: sky130_fd_sc_hd__mux2_1
+========================================================================
+A. THÔNG TIN CELL TYPE
+──────────────────────
+• Loại: 2-input Multiplexer
+• Delay điển hình: 0.7-0.8ns (SS corner)
+
+B. PHÂN TÍCH TIMING
+───────────────────
+• Số lần xuất hiện: 2
+• Delay trung bình: 0.2978 ns
+• Delay nhỏ nhất: 0.2790 ns
+• Delay lớn nhất: 0.3166 ns
+• So với expected (0.75 ns): 0.4x
+
+C. NGUYÊN NHÂN DELAY
+────────────────────
+• Cell Internal:
+• External Factors:
+  - Output load capacitance
+  - Input slew rate
+  - Fanout
+• Environmental:
+  - SS corner (Slow-Slow transistors)
+  - Temperature 100°C
+  - Voltage 1.60V
+

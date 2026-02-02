@@ -1,0 +1,29 @@
+Startpoint: din[10] (input port clocked by CLK)
+Endpoint: bus[10] (output port clocked by CLK)
+Path Group: CLK
+Path Type: min
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock CLK (rise edge)
+   0.000    0.000   clock network delay (propagated)
+  12.000   12.000 v input external delay
+   0.000   12.000 v din[10] (in)
+   0.127   12.127 ^ $abc$6754$auto$blifparse.cc:386:parse_blif$6872/Y (sky130_fd_sc_hd__o21ai_0)
+   0.577   12.703 v $abc$6754$auto$blifparse.cc:386:parse_blif$6873/Y (sky130_fd_sc_hd__a21oi_1)
+   0.000   12.703 v bus[10] (out)
+           12.703   data arrival time
+
+   0.000    0.000   clock CLK (rise edge)
+   0.000    0.000   clock network delay (propagated)
+   1.000    1.000   clock uncertainty
+   0.000    1.000   clock reconvergence pessimism
+ -12.000  -11.000   output external delay
+          -11.000   data required time
+-----------------------------------------------------------
+          -11.000   data required time
+          -12.703   data arrival time
+-----------------------------------------------------------
+           23.703   slack (MET)
+
+

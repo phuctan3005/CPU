@@ -1,0 +1,58 @@
+Startpoint: buswires[0] (input port clocked by clock)
+Endpoint: _146_ (rising edge-triggered flip-flop clocked by clock)
+Path Group: clock
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.30    0.30 ^ input external delay
+   0.00    0.30 ^ buswires[0] (in)
+   0.12    0.42 v _053_/X (sky130_fd_sc_hd__xor2_1)
+   0.00    0.42 v _146_/D (sky130_fd_sc_hd__dfxtp_1)
+           0.42   data arrival time
+
+   0.00    0.00   clock clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _146_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.12   -0.12   library hold time
+          -0.12   data required time
+---------------------------------------------------------
+          -0.12   data required time
+          -0.42   data arrival time
+---------------------------------------------------------
+           0.54   slack (MET)
+
+
+Startpoint: _179_ (rising edge-triggered flip-flop clocked by clock)
+Endpoint: _163_ (rising edge-triggered flip-flop clocked by clock)
+Path Group: clock
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clock (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _179_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   1.65    1.65 ^ _179_/Q (sky130_fd_sc_hd__dfxtp_1)
+   1.26    2.91 v _057_/X (sky130_fd_sc_hd__xor3_1)
+   0.29    3.20 v _058_/X (sky130_fd_sc_hd__xor2_1)
+   0.64    3.85 v _059_/X (sky130_fd_sc_hd__mux2_1)
+   0.00    3.85 v _163_/D (sky130_fd_sc_hd__dfxtp_1)
+           3.85   data arrival time
+
+   2.00    2.00   clock clock (rise edge)
+   0.00    2.00   clock network delay (ideal)
+   0.00    2.00   clock reconvergence pessimism
+           2.00 ^ _163_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.30    1.70   library setup time
+           1.70   data required time
+---------------------------------------------------------
+           1.70   data required time
+          -3.85   data arrival time
+---------------------------------------------------------
+          -2.15   slack (VIOLATED)
+
+

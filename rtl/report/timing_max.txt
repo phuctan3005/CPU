@@ -1,0 +1,30 @@
+Startpoint: run (input port clocked by CLK)
+Endpoint: done (output port clocked by CLK)
+Path Group: CLK
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock CLK (rise edge)
+   0.000    0.000   clock network delay (propagated)
+  12.000   12.000 v input external delay
+   0.000   12.000 v run (in)
+   0.040   12.040 ^ $abc$6754$auto$blifparse.cc:386:parse_blif$6916/Y (sky130_fd_sc_hd__nand2_1)
+   0.047   12.087 v $abc$6754$auto$blifparse.cc:386:parse_blif$6917/Y (sky130_fd_sc_hd__a21oi_1)
+   2.148   14.235 ^ $abc$6754$auto$blifparse.cc:386:parse_blif$6926/Y (sky130_fd_sc_hd__o21ai_0)
+   0.000   14.235 ^ done (out)
+           14.235   data arrival time
+
+  20.000   20.000   clock CLK (rise edge)
+   0.000   20.000   clock network delay (propagated)
+  -1.000   19.000   clock uncertainty
+   0.000   19.000   clock reconvergence pessimism
+ -12.000    7.000   output external delay
+            7.000   data required time
+-----------------------------------------------------------
+            7.000   data required time
+          -14.235   data arrival time
+-----------------------------------------------------------
+           -7.235   slack (VIOLATED)
+
+

@@ -1,0 +1,31 @@
+========================================================================
+PHÂN TÍCH CELL: sky130_fd_sc_hd__dfxtp_1
+========================================================================
+A. THÔNG TIN CELL TYPE
+──────────────────────
+• Loại: D Flip-Flop (Sequential)
+• Chức năng: Lưu trữ dữ liệu
+• Delay điển hình: 0.5-0.6ns (SS corner)
+
+B. PHÂN TÍCH TIMING
+───────────────────
+• Số lần xuất hiện: 3
+• Delay trung bình: 0.0983 ns
+• Delay nhỏ nhất: 0.0000 ns
+• Delay lớn nhất: 0.2950 ns
+• So với expected (0.55 ns): 0.2x
+
+C. NGUYÊN NHÂN DELAY
+────────────────────
+• Cell Internal:
+  - Clock-to-Q propagation
+  - Master-slave latch switching
+• External Factors:
+  - Output load capacitance
+  - Input slew rate
+  - Fanout
+• Environmental:
+  - SS corner (Slow-Slow transistors)
+  - Temperature 100°C
+  - Voltage 1.60V
+

@@ -1,0 +1,7 @@
+Clock core_clk
+Latency      CRPR       Skew
+_1077_/CLK ^
+ 0.0000
+_1077_/CLK ^
+ 0.0000    0.0000     0.0000
+

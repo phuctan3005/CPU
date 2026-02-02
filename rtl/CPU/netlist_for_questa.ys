@@ -1,0 +1,28 @@
+read_verilog black_cell.v
+read_verilog gray_cell.v
+read_verilog brent_kung_adder_16.v
+read_verilog alu.v
+read_verilog control_unit.v
+read_verilog counter.v
+read_verilog mux.v
+read_verilog register.v
+read_verilog register_ir.v
+read_verilog cpu.v
+
+hierarchy -top cpu
+proc
+flatten
+opt
+fsm
+memory
+opt_clean
+
+techmap
+opt
+
+# Dùng cổng cơ bản CMOS2 (phù hợp Visualizer)
+abc -g cmos2
+
+opt_clean
+
+write_verilog -noattr cpu_netlist_visualizer.v

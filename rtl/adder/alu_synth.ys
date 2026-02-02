@@ -1,0 +1,24 @@
+read_verilog alu.v
+
+
+#read_liberty -lib /home/tannguyen142/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib
+#read_liberty -lib /home/tannguyen142/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib
+read_liberty -lib /home/tannguyen142/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+
+hierarchy -top alu
+
+check
+
+proc; opt; fsm; opt; memory_map; opt
+
+techmap; opt -fast
+
+dfflibmap -liberty /home/tannguyen142/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib
+opt_clean; opt
+
+abc -liberty /home/tannguyen142/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib 
+
+opt -fast;opt_clean
+stat
+write_verilog alu_netlist.v

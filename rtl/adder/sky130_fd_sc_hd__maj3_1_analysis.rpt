@@ -1,0 +1,31 @@
+========================================================================
+PHÂN TÍCH CELL: sky130_fd_sc_hd__maj3_1
+========================================================================
+A. THÔNG TIN CELL TYPE
+──────────────────────
+• Loại: Majority Gate (Combinational)
+• Chức năng: Output = 1 khi ≥2 inputs = 1
+• Delay điển hình: 0.8-0.9ns (SS corner)
+
+B. PHÂN TÍCH TIMING
+───────────────────
+• Số lần xuất hiện: 12
+• Delay trung bình: 0.3684 ns
+• Delay nhỏ nhất: 0.3333 ns
+• Delay lớn nhất: 0.3922 ns
+• So với expected (0.85 ns): 0.4x
+
+C. NGUYÊN NHÂN DELAY
+────────────────────
+• Cell Internal:
+  - Logic 3-input phức tạp
+  - Nhiều transistor stages
+• External Factors:
+  - Output load capacitance
+  - Input slew rate
+  - Fanout
+• Environmental:
+  - SS corner (Slow-Slow transistors)
+  - Temperature 100°C
+  - Voltage 1.60V
+

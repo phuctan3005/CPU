@@ -1,0 +1,12 @@
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 20
+Design : cpu
+Date   : Tue Nov 18 07:33:10 UTC 2025
+****************************************
+
+Operating Conditions: WORST
+Library: sky130_fd_sc_hd__ss_100C_1v60
+

@@ -1,0 +1,241 @@
+m255
+K4
+z2
+!s11f vlog 2021.2_1 2021.05, May 15 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/tannguyen142/my_project/CPU_THAY_DONG
+valu
+Z1 !s110 1767945666
+!i10b 1
+!s100 ]SkMSB;<C<FLR]12MYQPm1
+I^W^UJ1bDgh<VfOKZQ0<QQ1
+R0
+Z2 w1767945108
+Z3 8cpu_netlist.v
+Z4 Fcpu_netlist.v
+!i122 0
+L0 3 493
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2021.2_1;73
+r1
+!s85 0
+31
+Z7 !s108 1767945665.000000
+Z8 !s107 cpu_netlist.v|
+Z9 !s90 -work|work|+define+SKY130_FD_SC_HD|+define+FUNCTIONAL|+define+UNIT_DELAY=#1|-suppress|2892|-suppress|2167|cpu_netlist.v|
+!i113 0
+Z10 o-suppress 2892 -suppress 2167 -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z11 !s92 -suppress 2892 -suppress 2167 -work work +define+SKY130_FD_SC_HD +define+FUNCTIONAL +define+UNIT_DELAY=#1 -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z12 tCvgOpt 0
+vcla16
+R1
+!i10b 1
+!s100 jIeMUdYMLBI4c_<6^=Q?U2
+Ioj@`mhOQV<DPBEa?daHb22
+R0
+R2
+R3
+R4
+!i122 0
+L0 497 72
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+vcla4
+R1
+!i10b 1
+!s100 YhKSWb4L]PhJSh5df0K@]3
+I]d1SmmU@D@m`MIJ@:W8XE2
+R0
+R2
+R3
+R4
+!i122 0
+L0 570 157
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+vcontrol_unit
+R1
+!i10b 1
+!s100 inTKng^l>B]S[N;O>XfPk1
+IG8zkf[>?4X1m2PYnUo_Z?0
+R0
+R2
+R3
+R4
+!i122 0
+L0 728 282
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+vcounter
+R1
+!i10b 1
+!s100 CZEZ7[5AJYzn0AoLoGbm51
+I1B`]RVF0MO1<lNhIXYLLV1
+R0
+R2
+R3
+R4
+!i122 0
+L0 1011 36
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+vcpu
+R1
+!i10b 1
+!s100 R>T5zKj^m]8BPAf>3d^600
+Im07X0EQngjWD1MT7cc`i02
+R0
+R2
+R3
+R4
+!i122 0
+L0 1048 134
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+vmux
+R1
+!i10b 1
+!s100 F?9>Uil[^l;9YL2RCL`NO3
+IP7=F^1B`C1lQ1ZfHXI]KF0
+R0
+R2
+R3
+R4
+!i122 0
+L0 1183 1185
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+vregister
+R1
+!i10b 1
+!s100 k1<cl@aN8z6C;O1[@z>7j0
+I7Uh4e;Dkf00WzfYV48Xam3
+R0
+R2
+R3
+R4
+!i122 0
+L0 2369 202
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+vregister_ir
+R1
+!i10b 1
+!s100 4BJC?c@9A3Ei]dn2:cH@n0
+ISnfZNh7l[P<kV4P_0JcP73
+R0
+R2
+R3
+R4
+!i122 0
+L0 2572 118
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R12
+vtb_cpu
+R1
+!i10b 1
+!s100 Wfa;Nack47Lz`i915De7o3
+I90ZNZe:HoWBUBn5D@Im953
+R0
+w1767944975
+8tb_cpu.v
+Ftb_cpu.v
+!i122 1
+L0 2 143
+R5
+R6
+r1
+!s85 0
+31
+!s108 1767945666.000000
+!s107 tb_cpu.v|
+!s90 -work|work|+define+SKY130_FD_SC_HD|+define+FUNCTIONAL|-suppress|2892|tb_cpu.v|
+!i113 0
+o-suppress 2892 -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+!s92 -suppress 2892 -work work +define+SKY130_FD_SC_HD +define+FUNCTIONAL -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R12

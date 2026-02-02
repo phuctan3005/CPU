@@ -1,0 +1,724 @@
+# //  Questa Sim-64
+# //  Version 2021.2_1 linux_x86_64 May 15 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# vsim -t 1ps -L work -L sky130_fd_sc_hd -voptargs="+acc" work.tb_cpu -do "add wave -r /*; run -all" 
+# Start time: 15:01:11 on Jan 09,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Error: cpu_netlist.v(600): Module 'sky130_fd_sc_hd__lpflow_inputiso1p_1' is not defined.
+#  For instance '_17_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(605): Module 'sky130_fd_sc_hd__o21ai_0' is not defined.
+#  For instance '_18_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(611): Module 'sky130_fd_sc_hd__nor2_1' is not defined.
+#  For instance '_19_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(616): Module 'sky130_fd_sc_hd__o22ai_1' is not defined.
+#  For instance '_20_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(623): Module 'sky130_fd_sc_hd__nor2_1' is not defined.
+#  For instance '_21_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(628): Module 'sky130_fd_sc_hd__nand2_1' is not defined.
+#  For instance '_22_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(633): Module 'sky130_fd_sc_hd__nand3_1' is not defined.
+#  For instance '_23_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(639): Module 'sky130_fd_sc_hd__a21oi_1' is not defined.
+#  For instance '_24_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(645): Module 'sky130_fd_sc_hd__nand2_1' is not defined.
+#  For instance '_25_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(650): Module 'sky130_fd_sc_hd__nand2_1' is not defined.
+#  For instance '_26_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(655): Module 'sky130_fd_sc_hd__o211ai_1' is not defined.
+#  For instance '_27_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(662): Module 'sky130_fd_sc_hd__nand3b_1' is not defined.
+#  For instance '_28_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(668): Module 'sky130_fd_sc_hd__xnor2_1' is not defined.
+#  For instance '_29_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(673): Module 'sky130_fd_sc_hd__xnor2_1' is not defined.
+#  For instance '_30_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(678): Module 'sky130_fd_sc_hd__maj3_1' is not defined.
+#  For instance '_31_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(684): Module 'sky130_fd_sc_hd__nand2_1' is not defined.
+#  For instance '_32_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(689): Module 'sky130_fd_sc_hd__xnor2_1' is not defined.
+#  For instance '_33_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(694): Module 'sky130_fd_sc_hd__a21boi_0' is not defined.
+#  For instance '_34_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(700): Module 'sky130_fd_sc_hd__nor2b_1' is not defined.
+#  For instance '_35_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(705): Module 'sky130_fd_sc_hd__xnor2_1' is not defined.
+#  For instance '_36_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(710): Module 'sky130_fd_sc_hd__o21ai_0' is not defined.
+#  For instance '_37_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(716): Module 'sky130_fd_sc_hd__xnor2_1' is not defined.
+#  For instance '_38_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(721): Module 'sky130_fd_sc_hd__xnor2_1' is not defined.
+#  For instance '_39_' at path 'tb_cpu.uut.cpu_alu.cla_adder.cla0'
+# ** Error: cpu_netlist.v(511): Module 'sky130_fd_sc_hd__a21o_1' is not defined.
+#  For instance '_0_' at path 'tb_cpu.uut.cpu_alu.cla_adder'
+# ** Error: cpu_netlist.v(517): Module 'sky130_fd_sc_hd__a21o_1' is not defined.
+#  For instance '_1_' at path 'tb_cpu.uut.cpu_alu.cla_adder'
+# ** Error: cpu_netlist.v(523): Module 'sky130_fd_sc_hd__a21o_1' is not defined.
+#  For instance '_2_' at path 'tb_cpu.uut.cpu_alu.cla_adder'
+# ** Error: cpu_netlist.v(529): Module 'sky130_fd_sc_hd__a21o_1' is not defined.
+#  For instance '_3_' at path 'tb_cpu.uut.cpu_alu.cla_adder'
+# ** Error: cpu_netlist.v(55): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_032_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(61): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_033_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(67): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_034_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(73): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_035_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(79): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_036_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(85): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_037_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(91): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_038_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(97): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_039_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(103): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_040_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(109): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_041_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(115): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_042_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(121): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_043_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(127): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_044_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(133): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_045_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(139): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_046_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(145): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_047_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(151): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_048_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(157): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_049_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(163): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_050_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(169): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_051_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(175): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_052_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(181): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_053_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(187): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_054_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(193): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_055_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(199): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_056_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(205): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_057_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(211): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_058_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(217): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_059_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(223): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_060_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(229): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_061_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(235): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_062_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(241): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_063_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(247): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_064_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(252): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_065_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(257): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_066_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(262): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_067_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(267): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_068_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(272): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_069_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(277): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_070_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(282): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_071_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(287): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_072_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(292): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_073_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(297): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_074_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(302): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_075_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(307): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_076_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(312): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_077_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(317): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_078_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(322): Module 'sky130_fd_sc_hd__xor2_1' is not defined.
+#  For instance '_079_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(327): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_080_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(332): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_081_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(337): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_082_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(342): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_083_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(347): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_084_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(352): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_085_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(357): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_086_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(362): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_087_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(367): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_088_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(372): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_089_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(377): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_090_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(382): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_091_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(387): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_092_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(392): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_093_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(397): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_094_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(402): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_095_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(407): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_096_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(412): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_097_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(417): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_098_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(422): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_099_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(427): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_100_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(432): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_101_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(437): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_102_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(442): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_103_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(447): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_104_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(452): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_105_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(457): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_106_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(462): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_107_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(467): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_108_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(472): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_109_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(477): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_110_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(482): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_111_' at path 'tb_cpu.uut.cpu_alu'
+# ** Error: cpu_netlist.v(1021): Module 'sky130_fd_sc_hd__nor2_1' is not defined.
+#  For instance '_3_' at path 'tb_cpu.uut.cpu_counter'
+# ** Error: cpu_netlist.v(1026): Module 'sky130_fd_sc_hd__xnor2_1' is not defined.
+#  For instance '_4_' at path 'tb_cpu.uut.cpu_counter'
+# ** Error: cpu_netlist.v(1031): Module 'sky130_fd_sc_hd__nor2_1' is not defined.
+#  For instance '_5_' at path 'tb_cpu.uut.cpu_counter'
+# ** Error: cpu_netlist.v(1036): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_6_' at path 'tb_cpu.uut.cpu_counter'
+# ** Error: cpu_netlist.v(1041): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_7_' at path 'tb_cpu.uut.cpu_counter'
+# ** Error: cpu_netlist.v(778): Module 'sky130_fd_sc_hd__nor2_1' is not defined.
+#  For instance '_21_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(783): Module 'sky130_fd_sc_hd__nand2_1' is not defined.
+#  For instance '_22_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(788): Module 'sky130_fd_sc_hd__or3_1' is not defined.
+#  For instance '_23_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(794): Module 'sky130_fd_sc_hd__or3_1' is not defined.
+#  For instance '_24_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(800): Module 'sky130_fd_sc_hd__or3_1' is not defined.
+#  For instance '_25_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(806): Module 'sky130_fd_sc_hd__o311ai_0' is not defined.
+#  For instance '_26_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(814): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_27_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(818): Module 'sky130_fd_sc_hd__nand2_1' is not defined.
+#  For instance '_28_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(823): Module 'sky130_fd_sc_hd__nand2b_1' is not defined.
+#  For instance '_29_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(828): Module 'sky130_fd_sc_hd__lpflow_isobufsrc_1' is not defined.
+#  For instance '_30_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(833): Module 'sky130_fd_sc_hd__o21bai_1' is not defined.
+#  For instance '_31_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(839): Module 'sky130_fd_sc_hd__nand2b_1' is not defined.
+#  For instance '_32_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(844): Module 'sky130_fd_sc_hd__o211a_1' is not defined.
+#  For instance '_33_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(851): Module 'sky130_fd_sc_hd__o221ai_1' is not defined.
+#  For instance '_34_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(859): Module 'sky130_fd_sc_hd__nor2_1' is not defined.
+#  For instance '_35_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(864): Module 'sky130_fd_sc_hd__or4b_1' is not defined.
+#  For instance '_36_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(871): Module 'sky130_fd_sc_hd__lpflow_isobufsrc_1' is not defined.
+#  For instance '_37_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(876): Module 'sky130_fd_sc_hd__nand2b_1' is not defined.
+#  For instance '_38_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(881): Module 'sky130_fd_sc_hd__nor2_1' is not defined.
+#  For instance '_39_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(886): Module 'sky130_fd_sc_hd__o22ai_1' is not defined.
+#  For instance '_40_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(893): Module 'sky130_fd_sc_hd__nor2_1' is not defined.
+#  For instance '_41_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(898): Module 'sky130_fd_sc_hd__a22o_1' is not defined.
+#  For instance '_42_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(905): Module 'sky130_fd_sc_hd__a22o_1' is not defined.
+#  For instance '_43_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(912): Module 'sky130_fd_sc_hd__a22o_1' is not defined.
+#  For instance '_44_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(919): Module 'sky130_fd_sc_hd__nor3_1' is not defined.
+#  For instance '_45_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(925): Module 'sky130_fd_sc_hd__o21a_1' is not defined.
+#  For instance '_46_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(931): Module 'sky130_fd_sc_hd__nor2_1' is not defined.
+#  For instance '_47_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(936): Module 'sky130_fd_sc_hd__nand2b_1' is not defined.
+#  For instance '_48_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(941): Module 'sky130_fd_sc_hd__nor3_1' is not defined.
+#  For instance '_49_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(947): Module 'sky130_fd_sc_hd__nand2b_1' is not defined.
+#  For instance '_50_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(952): Module 'sky130_fd_sc_hd__nor3_1' is not defined.
+#  For instance '_51_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(958): Module 'sky130_fd_sc_hd__nand2_1' is not defined.
+#  For instance '_52_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(963): Module 'sky130_fd_sc_hd__nor3_1' is not defined.
+#  For instance '_53_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(969): Module 'sky130_fd_sc_hd__nand2b_1' is not defined.
+#  For instance '_54_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(974): Module 'sky130_fd_sc_hd__nor3_1' is not defined.
+#  For instance '_55_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(980): Module 'sky130_fd_sc_hd__nor2_1' is not defined.
+#  For instance '_56_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(985): Module 'sky130_fd_sc_hd__nor2_1' is not defined.
+#  For instance '_57_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(990): Module 'sky130_fd_sc_hd__nor2_1' is not defined.
+#  For instance '_58_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(995): Module 'sky130_fd_sc_hd__o211ai_1' is not defined.
+#  For instance '_59_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(1002): Module 'sky130_fd_sc_hd__nand3_1' is not defined.
+#  For instance '_60_' at path 'tb_cpu.uut.cpu_cu'
+# ** Error: cpu_netlist.v(2590): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_09_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2596): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_10_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2602): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_11_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2608): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_12_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2614): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_13_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2620): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_14_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2626): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_15_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2632): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_16_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2638): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_17_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2644): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_18_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2649): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_19_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2654): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_20_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2659): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_21_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2664): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_22_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2669): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_23_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2674): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_24_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2679): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_25_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(2684): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_26_' at path 'tb_cpu.uut.cpu_ir'
+# ** Error: cpu_netlist.v(1345): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_133_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1349): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_134_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1353): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_135_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1357): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_136_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1361): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_137_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1365): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_138_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1369): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_139_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1373): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_140_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1377): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_141_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1381): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_142_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1385): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_143_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1389): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_144_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1393): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_145_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1397): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_146_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1401): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_147_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1405): Module 'sky130_fd_sc_hd__clkinv_1' is not defined.
+#  For instance '_148_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1409): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_149_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1416): Module 'sky130_fd_sc_hd__and3b_1' is not defined.
+#  For instance '_150_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1422): Module 'sky130_fd_sc_hd__nor3_1' is not defined.
+#  For instance '_151_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1428): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_152_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1435): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_153_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1442): Module 'sky130_fd_sc_hd__nor3b_1' is not defined.
+#  For instance '_154_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1448): Module 'sky130_fd_sc_hd__and3b_1' is not defined.
+#  For instance '_155_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1454): Module 'sky130_fd_sc_hd__nor3b_1' is not defined.
+#  For instance '_156_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1460): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_157_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1468): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_158_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1475): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_159_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1483): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_160_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1491): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_161_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1497): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_162_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1504): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_163_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1511): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_164_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1518): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_165_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1526): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_166_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1533): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_167_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1541): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_168_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1549): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_169_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1555): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_170_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1562): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_171_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1569): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_172_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1576): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_173_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1584): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_174_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1591): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_175_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1599): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_176_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1607): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_177_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1613): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_178_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1620): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_179_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1627): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_180_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1634): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_181_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1642): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_182_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1649): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_183_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1657): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_184_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1665): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_185_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1671): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_186_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1678): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_187_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1685): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_188_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1692): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_189_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1700): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_190_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1707): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_191_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1715): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_192_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1723): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_193_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1729): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_194_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1736): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_195_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1743): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_196_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1750): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_197_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1758): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_198_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1765): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_199_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1773): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_200_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1781): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_201_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1787): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_202_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1794): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_203_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1801): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_204_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1808): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_205_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1816): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_206_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1823): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_207_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1831): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_208_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1839): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_209_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1845): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_210_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1852): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_211_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1859): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_212_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1866): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_213_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1874): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_214_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1881): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_215_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1889): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_216_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1897): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_217_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1903): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_218_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1910): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_219_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1917): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_220_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1924): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_221_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1932): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_222_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1939): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_223_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1947): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_224_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1955): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_225_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1961): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_226_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1968): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_227_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1975): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_228_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1982): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_229_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1990): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_230_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(1997): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_231_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2005): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_232_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2013): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_233_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2019): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_234_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2026): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_235_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2033): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_236_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2040): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_237_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2048): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_238_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2055): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_239_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2063): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_240_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2071): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_241_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2077): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_242_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2084): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_243_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2091): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_244_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2098): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_245_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2106): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_246_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2113): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_247_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2121): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_248_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2129): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_249_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2135): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_250_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2142): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_251_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2149): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_252_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2156): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_253_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2164): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_254_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2171): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_255_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2179): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_256_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2187): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_257_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2193): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_258_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2200): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_259_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2207): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_260_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2214): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_261_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2222): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_262_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2229): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_263_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2237): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_264_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2245): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_265_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2251): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_266_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2258): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_267_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2265): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_268_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2272): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_269_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2280): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_270_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2287): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_271_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2295): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_272_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2303): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_273_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2309): Module 'sky130_fd_sc_hd__and4b_1' is not defined.
+#  For instance '_274_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2316): Module 'sky130_fd_sc_hd__and4_1' is not defined.
+#  For instance '_275_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2323): Module 'sky130_fd_sc_hd__nor4bb_1' is not defined.
+#  For instance '_276_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2330): Module 'sky130_fd_sc_hd__a221oi_1' is not defined.
+#  For instance '_277_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2338): Module 'sky130_fd_sc_hd__a22oi_1' is not defined.
+#  For instance '_278_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2345): Module 'sky130_fd_sc_hd__a2111oi_0' is not defined.
+#  For instance '_279_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2353): Module 'sky130_fd_sc_hd__a32oi_1' is not defined.
+#  For instance '_280_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2361): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_281_' at path 'tb_cpu.uut.cpu_mux'
+# ** Error: cpu_netlist.v(2394): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_16_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2400): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_17_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2406): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_18_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2412): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_19_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2418): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_20_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2424): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_21_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2430): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_22_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2436): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_23_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2442): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_24_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2448): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_25_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2454): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_26_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2460): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_27_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2466): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_28_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2472): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_29_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2478): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_30_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2484): Module 'sky130_fd_sc_hd__mux2_1' is not defined.
+#  For instance '_31_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2490): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_32_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2495): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_33_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2500): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_34_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2505): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_35_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2510): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_36_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2515): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_37_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2520): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_38_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2525): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_39_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2530): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_40_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2535): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_41_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2540): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_42_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2545): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_43_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2550): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_44_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2555): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_45_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2560): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_46_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# ** Error: cpu_netlist.v(2565): Module 'sky130_fd_sc_hd__dfxtp_1' is not defined.
+#  For instance '_47_' at path 'tb_cpu.uut.\genblk1[0].cpu_register '
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=351, Warnings=0.
+# Error loading design
+# End time: 15:01:11 on Jan 09,2026, Elapsed time: 0:00:00
+# Errors: 351, Warnings: 0

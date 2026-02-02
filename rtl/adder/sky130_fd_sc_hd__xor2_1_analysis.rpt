@@ -1,0 +1,28 @@
+========================================================================
+PHÂN TÍCH CELL: sky130_fd_sc_hd__xor2_1
+========================================================================
+A. THÔNG TIN CELL TYPE
+──────────────────────
+• Loại: XOR Gate
+• Delay điển hình: 0.6-0.8ns (SS corner)
+
+B. PHÂN TÍCH TIMING
+───────────────────
+• Số lần xuất hiện: 1
+• Delay trung bình: 0.0856 ns
+• Delay nhỏ nhất: 0.0856 ns
+• Delay lớn nhất: 0.0856 ns
+• So với expected (0.70 ns): 0.1x
+
+C. NGUYÊN NHÂN DELAY
+────────────────────
+• Cell Internal:
+• External Factors:
+  - Output load capacitance
+  - Input slew rate
+  - Fanout
+• Environmental:
+  - SS corner (Slow-Slow transistors)
+  - Temperature 100°C
+  - Voltage 1.60V
+

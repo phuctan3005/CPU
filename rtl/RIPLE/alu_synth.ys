@@ -1,0 +1,26 @@
+read_verilog full_adder.v
+read_verilog ripple_carry_16bit.v
+read_verilog alu.v
+
+
+read_liberty -lib /home/tannguyen142/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib
+#read_liberty -lib /home/tannguyen142/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib
+#read_liberty -lib /home/tannguyen142/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+
+hierarchy -top alu
+check
+proc
+flatten
+opt
+fsm
+memory
+opt_clean
+techmap 
+opt
+dfflibmap -liberty /home/tannguyen142/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib
+abc -liberty /home/tannguyen142/.ciel/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib -D 1500
+
+opt_clean
+stat
+write_verilog alu_netlist.v

@@ -1,0 +1,43 @@
+Startpoint: _272_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _270_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _272_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.2950    0.2950 v _272_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.3166    0.6116 v _140_/X (sky130_fd_sc_hd__mux2_1)
+   0.3633    0.9750 v _145_/X (sky130_fd_sc_hd__maj3_1)
+   0.3668    1.3417 v _150_/X (sky130_fd_sc_hd__maj3_1)
+   0.3641    1.7058 v _155_/X (sky130_fd_sc_hd__maj3_1)
+   0.3723    2.0782 v _161_/X (sky130_fd_sc_hd__maj3_1)
+   0.3333    2.4114 v _171_/X (sky130_fd_sc_hd__maj3_1)
+   0.3586    2.7700 v _177_/X (sky130_fd_sc_hd__maj3_1)
+   0.3730    3.1431 v _182_/X (sky130_fd_sc_hd__maj3_1)
+   0.3744    3.5174 v _189_/X (sky130_fd_sc_hd__maj3_1)
+   0.3743    3.8918 v _196_/X (sky130_fd_sc_hd__maj3_1)
+   0.3635    4.2553 v _206_/X (sky130_fd_sc_hd__maj3_1)
+   0.3922    4.6475 v _210_/X (sky130_fd_sc_hd__maj3_1)
+   0.3849    5.0324 v _217_/X (sky130_fd_sc_hd__maj3_1)
+   0.2069    5.2392 ^ _226_/Y (sky130_fd_sc_hd__a21boi_0)
+   0.0856    5.3248 v _232_/X (sky130_fd_sc_hd__xor2_1)
+   0.2790    5.6039 v _233_/X (sky130_fd_sc_hd__mux2_1)
+   0.0000    5.6039 v _270_/D (sky130_fd_sc_hd__dfxtp_1)
+             5.6039   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _270_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.1232    1.8768   library setup time
+             1.8768   data required time
+-------------------------------------------------------------
+             1.8768   data required time
+            -5.6039   data arrival time
+-------------------------------------------------------------
+            -3.7271   slack (VIOLATED)
+
+

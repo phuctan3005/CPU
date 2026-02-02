@@ -1,0 +1,63 @@
+Startpoint: _1212_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: done (output port clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _1212_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.6411    0.6411 v _1212_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.2159    0.8569 ^ _1010_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.1009    0.9578 v _1011_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0000    0.9578 v done (out)
+             0.9578   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+  -0.3000   -0.3000   output external delay
+            -0.3000   data required time
+-------------------------------------------------------------
+            -0.3000   data required time
+            -0.9578   data arrival time
+-------------------------------------------------------------
+             1.2578   slack (MET)
+
+
+Startpoint: _1211_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: bus[2] (output port clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _1211_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.6210    0.6210 v _1211_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.8003    1.4213 v _0530_/X (sky130_fd_sc_hd__or3_1)
+   0.5512    1.9726 ^ _0532_/Y (sky130_fd_sc_hd__o22ai_1)
+   0.5056    2.4782 v _0537_/Y (sky130_fd_sc_hd__a22oi_1)
+   1.6410    4.1192 ^ _0542_/Y (sky130_fd_sc_hd__nor3_1)
+   0.6301    4.7493 v _0722_/Y (sky130_fd_sc_hd__a22oi_1)
+   0.5404    5.2897 v _0723_/X (sky130_fd_sc_hd__and4_1)
+   0.2362    5.5259 ^ _0725_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.6497    6.1756 v _0726_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.1179    6.2934 ^ _0727_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.0000    6.2934 ^ bus[2] (out)
+             6.2934   data arrival time
+
+   2.0000    2.0000   clock core_clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+  -0.3000    1.7000   output external delay
+             1.7000   data required time
+-------------------------------------------------------------
+             1.7000   data required time
+            -6.2934   data arrival time
+-------------------------------------------------------------
+            -4.5934   slack (VIOLATED)
+
+

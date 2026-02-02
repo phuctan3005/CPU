@@ -1,0 +1,571 @@
+Startpoint: din[0] (input port clocked by core_clk)
+Endpoint: _1204_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.3000    0.3000 ^ input external delay
+   0.0000    0.3000 ^ din[0] (in)
+   0.1835    0.4835 ^ _0929_/X (sky130_fd_sc_hd__mux2_1)
+   0.0000    0.4835 ^ _1204_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.4835   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1204_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0806   -0.0806   library hold time
+            -0.0806   data required time
+-------------------------------------------------------------
+            -0.0806   data required time
+            -0.4835   data arrival time
+-------------------------------------------------------------
+             0.5641   slack (MET)
+
+
+Startpoint: din[1] (input port clocked by core_clk)
+Endpoint: _1205_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.3000    0.3000 ^ input external delay
+   0.0000    0.3000 ^ din[1] (in)
+   0.1835    0.4835 ^ _0930_/X (sky130_fd_sc_hd__mux2_1)
+   0.0000    0.4835 ^ _1205_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.4835   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1205_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0806   -0.0806   library hold time
+            -0.0806   data required time
+-------------------------------------------------------------
+            -0.0806   data required time
+            -0.4835   data arrival time
+-------------------------------------------------------------
+             0.5641   slack (MET)
+
+
+Startpoint: din[2] (input port clocked by core_clk)
+Endpoint: _1206_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.3000    0.3000 ^ input external delay
+   0.0000    0.3000 ^ din[2] (in)
+   0.1835    0.4835 ^ _0931_/X (sky130_fd_sc_hd__mux2_1)
+   0.0000    0.4835 ^ _1206_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.4835   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1206_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0806   -0.0806   library hold time
+            -0.0806   data required time
+-------------------------------------------------------------
+            -0.0806   data required time
+            -0.4835   data arrival time
+-------------------------------------------------------------
+             0.5641   slack (MET)
+
+
+Startpoint: din[3] (input port clocked by core_clk)
+Endpoint: _1207_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.3000    0.3000 ^ input external delay
+   0.0000    0.3000 ^ din[3] (in)
+   0.1835    0.4835 ^ _0932_/X (sky130_fd_sc_hd__mux2_1)
+   0.0000    0.4835 ^ _1207_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.4835   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1207_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0806   -0.0806   library hold time
+            -0.0806   data required time
+-------------------------------------------------------------
+            -0.0806   data required time
+            -0.4835   data arrival time
+-------------------------------------------------------------
+             0.5641   slack (MET)
+
+
+Startpoint: din[4] (input port clocked by core_clk)
+Endpoint: _1208_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.3000    0.3000 ^ input external delay
+   0.0000    0.3000 ^ din[4] (in)
+   0.1835    0.4835 ^ _0933_/X (sky130_fd_sc_hd__mux2_1)
+   0.0000    0.4835 ^ _1208_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.4835   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1208_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0806   -0.0806   library hold time
+            -0.0806   data required time
+-------------------------------------------------------------
+            -0.0806   data required time
+            -0.4835   data arrival time
+-------------------------------------------------------------
+             0.5641   slack (MET)
+
+
+Startpoint: din[5] (input port clocked by core_clk)
+Endpoint: _1209_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.3000    0.3000 ^ input external delay
+   0.0000    0.3000 ^ din[5] (in)
+   0.1835    0.4835 ^ _0934_/X (sky130_fd_sc_hd__mux2_1)
+   0.0000    0.4835 ^ _1209_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.4835   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1209_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0806   -0.0806   library hold time
+            -0.0806   data required time
+-------------------------------------------------------------
+            -0.0806   data required time
+            -0.4835   data arrival time
+-------------------------------------------------------------
+             0.5641   slack (MET)
+
+
+Startpoint: din[6] (input port clocked by core_clk)
+Endpoint: _1210_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.3000    0.3000 ^ input external delay
+   0.0000    0.3000 ^ din[6] (in)
+   0.1835    0.4835 ^ _0935_/X (sky130_fd_sc_hd__mux2_1)
+   0.0000    0.4835 ^ _1210_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.4835   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1210_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0806   -0.0806   library hold time
+            -0.0806   data required time
+-------------------------------------------------------------
+            -0.0806   data required time
+            -0.4835   data arrival time
+-------------------------------------------------------------
+             0.5641   slack (MET)
+
+
+Startpoint: din[7] (input port clocked by core_clk)
+Endpoint: _1211_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.3000    0.3000 ^ input external delay
+   0.0000    0.3000 ^ din[7] (in)
+   0.1835    0.4835 ^ _0936_/X (sky130_fd_sc_hd__mux2_1)
+   0.0000    0.4835 ^ _1211_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.4835   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1211_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0806   -0.0806   library hold time
+            -0.0806   data required time
+-------------------------------------------------------------
+            -0.0806   data required time
+            -0.4835   data arrival time
+-------------------------------------------------------------
+             0.5641   slack (MET)
+
+
+Startpoint: din[8] (input port clocked by core_clk)
+Endpoint: _1212_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.3000    0.3000 ^ input external delay
+   0.0000    0.3000 ^ din[8] (in)
+   0.1835    0.4835 ^ _0937_/X (sky130_fd_sc_hd__mux2_1)
+   0.0000    0.4835 ^ _1212_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.4835   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1212_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0806   -0.0806   library hold time
+            -0.0806   data required time
+-------------------------------------------------------------
+            -0.0806   data required time
+            -0.4835   data arrival time
+-------------------------------------------------------------
+             0.5641   slack (MET)
+
+
+Startpoint: run (input port clocked by core_clk)
+Endpoint: _1202_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.3000    0.3000 v input external delay
+   0.0000    0.3000 v run (in)
+   0.1239    0.4239 ^ _0922_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1413    0.5652 v _0925_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.0000    0.5652 v _1202_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.5652   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1202_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.1227   -0.1227   library hold time
+            -0.1227   data required time
+-------------------------------------------------------------
+            -0.1227   data required time
+            -0.5652   data arrival time
+-------------------------------------------------------------
+             0.6878   slack (MET)
+
+
+Startpoint: run (input port clocked by core_clk)
+Endpoint: _1202_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.3000    0.3000 ^ input external delay
+   0.0000    0.3000 ^ run (in)
+   0.1327    0.4327 v _0922_/Y (sky130_fd_sc_hd__nand2_1)
+   0.2273    0.6600 ^ _0925_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.0000    0.6600 ^ _1202_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.6600   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1202_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.0927   -0.0927   library hold time
+            -0.0927   data required time
+-------------------------------------------------------------
+            -0.0927   data required time
+            -0.6600   data arrival time
+-------------------------------------------------------------
+             0.7528   slack (MET)
+
+
+Startpoint: _1090_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _1090_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _1090_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.5558    0.5558 v _1090_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.0742    0.6300 ^ _0707_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1131    0.7431 v _0708_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0000    0.7431 v _1090_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.7431   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1090_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.1300   -0.1300   library hold time
+            -0.1300   data required time
+-------------------------------------------------------------
+            -0.1300   data required time
+            -0.7431   data arrival time
+-------------------------------------------------------------
+             0.8731   slack (MET)
+
+
+Startpoint: _1091_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _1091_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _1091_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.5558    0.5558 v _1091_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.0742    0.6300 ^ _0717_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1131    0.7431 v _0718_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0000    0.7431 v _1091_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.7431   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1091_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.1300   -0.1300   library hold time
+            -0.1300   data required time
+-------------------------------------------------------------
+            -0.1300   data required time
+            -0.7431   data arrival time
+-------------------------------------------------------------
+             0.8731   slack (MET)
+
+
+Startpoint: _1092_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _1092_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _1092_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.5558    0.5558 v _1092_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.0742    0.6300 ^ _0728_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1131    0.7431 v _0729_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0000    0.7431 v _1092_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.7431   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1092_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.1300   -0.1300   library hold time
+            -0.1300   data required time
+-------------------------------------------------------------
+            -0.1300   data required time
+            -0.7431   data arrival time
+-------------------------------------------------------------
+             0.8731   slack (MET)
+
+
+Startpoint: _1077_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _1077_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _1077_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.5558    0.5558 v _1077_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.0742    0.6300 ^ _0563_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1131    0.7432 v _0564_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0000    0.7432 v _1077_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.7432   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1077_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.1300   -0.1300   library hold time
+            -0.1300   data required time
+-------------------------------------------------------------
+            -0.1300   data required time
+            -0.7432   data arrival time
+-------------------------------------------------------------
+             0.8732   slack (MET)
+
+
+Startpoint: _1078_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _1078_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _1078_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.5558    0.5558 v _1078_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.0742    0.6300 ^ _0574_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1131    0.7432 v _0575_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0000    0.7432 v _1078_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.7432   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1078_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.1300   -0.1300   library hold time
+            -0.1300   data required time
+-------------------------------------------------------------
+            -0.1300   data required time
+            -0.7432   data arrival time
+-------------------------------------------------------------
+             0.8732   slack (MET)
+
+
+Startpoint: _1079_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _1079_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _1079_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.5558    0.5558 v _1079_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.0742    0.6300 ^ _0585_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1131    0.7432 v _0586_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0000    0.7432 v _1079_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.7432   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1079_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.1300   -0.1300   library hold time
+            -0.1300   data required time
+-------------------------------------------------------------
+            -0.1300   data required time
+            -0.7432   data arrival time
+-------------------------------------------------------------
+             0.8732   slack (MET)
+
+
+Startpoint: _1080_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _1080_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _1080_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.5558    0.5558 v _1080_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.0742    0.6300 ^ _0596_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1131    0.7432 v _0597_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0000    0.7432 v _1080_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.7432   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1080_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.1300   -0.1300   library hold time
+            -0.1300   data required time
+-------------------------------------------------------------
+            -0.1300   data required time
+            -0.7432   data arrival time
+-------------------------------------------------------------
+             0.8732   slack (MET)
+
+
+Startpoint: _1081_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _1081_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _1081_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.5558    0.5558 v _1081_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.0742    0.6300 ^ _0607_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1131    0.7432 v _0608_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0000    0.7432 v _1081_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.7432   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1081_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.1300   -0.1300   library hold time
+            -0.1300   data required time
+-------------------------------------------------------------
+            -0.1300   data required time
+            -0.7432   data arrival time
+-------------------------------------------------------------
+             0.8732   slack (MET)
+
+
+Startpoint: _1082_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _1082_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _1082_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.5558    0.5558 v _1082_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.0742    0.6300 ^ _0618_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1131    0.7432 v _0619_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0000    0.7432 v _1082_/D (sky130_fd_sc_hd__dfxtp_1)
+             0.7432   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+             0.0000 ^ _1082_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.1300   -0.1300   library hold time
+            -0.1300   data required time
+-------------------------------------------------------------
+            -0.1300   data required time
+            -0.7432   data arrival time
+-------------------------------------------------------------
+             0.8732   slack (MET)
+
+

@@ -1,0 +1,12 @@
+OpenSTA 2.4.0 41a51eaf4c Copyright (c) 2021, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: cpu_nestlist.v line 1820, module $_DFFE_PP_ not found. Creating black box for \$auto$ff.cc:266:slice$5368 .
+Warning: cpu_nestlist.v line 2450, module $_SDFF_PP0_ not found. Creating black box for \$auto$ff.cc:266:slice$5476 .
+Warning: cpu.sdc line 21, set_input_delay relative to a clock defined on the same port/pin not allowed.
+CLK period_min = 0.00 fmax = inf
+
+✅ STA reports generated successfully in ./report/

@@ -1,0 +1,59 @@
+Startpoint: run (input port clocked by core_clk)
+Endpoint: done (output port clocked by core_clk)
+Path Group: core_clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.3000    0.3000 v input external delay
+   0.0000    0.3000 v run (in)
+   0.1239    0.4239 ^ _0922_/Y (sky130_fd_sc_hd__nand2_1)
+   0.1408    0.5647 v _1010_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.1447    0.7093 ^ _1011_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0000    0.7093 ^ done (out)
+             0.7093   data arrival time
+
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000   clock reconvergence pessimism
+  -0.3000   -0.3000   output external delay
+            -0.3000   data required time
+-------------------------------------------------------------
+            -0.3000   data required time
+            -0.7093   data arrival time
+-------------------------------------------------------------
+             1.0093   slack (MET)
+
+
+Startpoint: din[0] (input port clocked by core_clk)
+Endpoint: bus[0] (output port clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock core_clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.3000    0.3000 v input external delay
+   0.0000    0.3000 v din[0] (in)
+   0.1293    0.4293 ^ _0701_/Y (sky130_fd_sc_hd__nor2_1)
+   0.1046    0.5339 v _0702_/Y (sky130_fd_sc_hd__a31oi_1)
+   0.8647    1.3986 ^ _0703_/Y (sky130_fd_sc_hd__mux2i_1)
+   0.2536    1.6522 v _0704_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.0000    1.6522 v bus[0] (out)
+             1.6522   data arrival time
+
+   2.0000    2.0000   clock core_clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+  -0.3000    1.7000   output external delay
+             1.7000   data required time
+-------------------------------------------------------------
+             1.7000   data required time
+            -1.6522   data arrival time
+-------------------------------------------------------------
+             0.0478   slack (MET)
+
+
